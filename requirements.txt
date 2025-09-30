@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+sentence-transformers
+scikit-learn
+numpy
+faiss-cpu     # opsional, kalau kamu pake FAISS buat RAG
